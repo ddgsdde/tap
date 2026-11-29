@@ -1,10 +1,30 @@
 {
-  "generatedAt": "2026-11-29T03:42:24.689Z",
-  "block": 136352315,
+  "generatedAt": "2026-11-29T13:18:32.611Z",
+  "block": 136428956,
   "marketAddr": "0x6feEbbEbC07BcB90bd1Ac8b0CF9BaA4f0fF2B46f",
-  "maxId": 28321,
+  "maxId": 28324,
   "procStale": false,
   "listings": [
+    {
+      "id": 28322,
+      "seller": "0xc1c59C6EC5D37Ef390282Cbf2Ae2908df3DBdf98",
+      "circuits": "0xb1024b89886B9a34Aa4ff5F31C411D708b20a14C",
+      "circuitId": "5607",
+      "price": "4640000000000000000",
+      "feeBps": 100,
+      "valid": true,
+      "procName": "TapeOut",
+      "nIn": 1,
+      "nOut": 1,
+      "nState": 143,
+      "gateCount": 149,
+      "width": 1,
+      "key": "0xb1024b89886b9a34aa4ff5f31c411d708b20a14c-5607",
+      "ownGates": 149,
+      "refs": 0,
+      "eligible": true,
+      "revoked": false
+    },
     {
       "id": 28321,
       "seller": "0xc1c59C6EC5D37Ef390282Cbf2Ae2908df3DBdf98",
@@ -61,26 +81,6 @@
       "width": 8,
       "key": "0xb1024b89886b9a34aa4ff5f31c411d708b20a14c-3299",
       "ownGates": 10,
-      "refs": 0,
-      "eligible": true,
-      "revoked": false
-    },
-    {
-      "id": 28318,
-      "seller": "0xc1c59C6EC5D37Ef390282Cbf2Ae2908df3DBdf98",
-      "circuits": "0xb1024b89886B9a34Aa4ff5F31C411D708b20a14C",
-      "circuitId": "5607",
-      "price": "4650000000000000000",
-      "feeBps": 100,
-      "valid": true,
-      "procName": "TapeOut",
-      "nIn": 1,
-      "nOut": 1,
-      "nState": 143,
-      "gateCount": 149,
-      "width": 1,
-      "key": "0xb1024b89886b9a34aa4ff5f31c411d708b20a14c-5607",
-      "ownGates": 149,
       "refs": 0,
       "eligible": true,
       "revoked": false
@@ -123628,6 +123628,26 @@
   ],
   "trades": [
     {
+      "id": "28324",
+      "buyer": "0xD1B102c4fC884421886F726d1DB456EFB5e2C9DB",
+      "circuits": "0xc38C95899Cd21522eF5dB37CD6BE4CB422cef58a",
+      "circuitId": "502",
+      "price": "212000000000000000",
+      "seller": "0x4677Cd7bC70827adf23a97C668e11EC99C216e70",
+      "ts": 1795956633,
+      "tx": "0xde481f76204e30740aded7eb4bf91341b57aede09a5b1bb252bd9c7138a681b3"
+    },
+    {
+      "id": "28323",
+      "buyer": "0x9F561beFFd47Ea8B475777ea951b04bc7B3c2EB0",
+      "circuits": "0xc38C95899Cd21522eF5dB37CD6BE4CB422cef58a",
+      "circuitId": "185",
+      "price": "212000000000000000",
+      "seller": "0xfe70DC2596B3388eFAAa3437802cB9F1d79ef9a1",
+      "ts": 1795948346,
+      "tx": "0x260121b9141e4e78d14587d9bb2a56380d0bf5449596df20442be789845a9556"
+    },
+    {
       "id": "28317",
       "buyer": "0xb4dC08434D8772aea5E833a641e9E41502729d14",
       "circuits": "0xc38C95899Cd21522eF5dB37CD6BE4CB422cef58a",
@@ -153606,28 +153626,8 @@
       "seller": "0x359a0E5087D383830c0437d32d54375861112E49",
       "ts": 1792129471,
       "tx": "0x4af97b1c4f7a68afe92e1b3a0962ca5b6a1ddd5d9f94a48862be935cf4b962e7"
-    },
-    {
-      "id": "22841",
-      "buyer": "0x36DF3423472E03490f6440E7AF485BE7649B3564",
-      "circuits": "0xc38C95899Cd21522eF5dB37CD6BE4CB422cef58a",
-      "circuitId": "630",
-      "price": "920000000000000000",
-      "seller": "0x10A2dD5C695DE14A4Dd013f597471FE992DaD17c",
-      "ts": 1792129442,
-      "tx": "0x3be5ed382f4164731b985b6ec06b176f6a7ae98485207e8ca617ce7b022a522e"
-    },
-    {
-      "id": "22383",
-      "buyer": "0x36DF3423472E03490f6440E7AF485BE7649B3564",
-      "circuits": "0xc38C95899Cd21522eF5dB37CD6BE4CB422cef58a",
-      "circuitId": "225",
-      "price": "920000000000000000",
-      "seller": "0xa1ff9Ef2C36d3F1E96A1d79686Eb1846de2E0ae9",
-      "ts": 1792129442,
-      "tx": "0x3be5ed382f4164731b985b6ec06b176f6a7ae98485207e8ca617ce7b022a522e"
     }
   ],
-  "vol24h": "1501810000000000000",
-  "volTotal": "1663578579541649651576"
+  "vol24h": "910400000000000000",
+  "volTotal": "1662162579541649651576"
 }
